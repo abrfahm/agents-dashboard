@@ -31,4 +31,5 @@ npm run dev
 ```
 
 ## Screenshots
-> _Add 2–3 screenshots or a short GIF of the Agent Dashboard and Chat Window here._
+
+![Agents Dashboard Overview](docs/dashboard.png)
